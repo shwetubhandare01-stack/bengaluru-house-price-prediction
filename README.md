@@ -6,6 +6,8 @@ A beginner machine learning project that predicts house prices in Bengaluru usin
 
 `Bengaluru_House_Data.csv` has 13,320 property listings, including area type, location, size, total square feet, bathrooms, balconies and price (in lakh rupees).
 
+Source: [Bengaluru House Price Data on Kaggle](https://www.kaggle.com/datasets/amitabhajoy/bengaluru-house-price-data)
+
 ## Approach
 
 1. Removed duplicate rows and rows with missing or invalid key values.
